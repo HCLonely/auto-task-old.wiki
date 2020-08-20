@@ -1,4 +1,4 @@
-## 本脚本支持以下网站（勾选的可以正常使用，未勾选的正在测试）：
+## 本脚本支持以下网站（勾选的可以正常使用，未勾选的正在测试）
 
 * [x] [giveaway.su](https://giveaway.su/)
 * [x] [marvelousga](https://marvelousga.com/)
