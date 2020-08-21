@@ -1,4 +1,6 @@
-## 本脚本支持以下网站（勾选的可以正常使用，未勾选的正在测试）
+# Website
+
+## This script supports the following websites (checked can be used normally, unchecked are being tested)
 
 * [x] [giveaway.su](https://giveaway.su/)
 * [x] [marvelousga](https://marvelousga.com/)
@@ -8,5 +10,5 @@
 * [x] [indiedb](https://www.indiedb.com/giveaways)
 * [ ] [takekey](https://takekey.ru/)
 * [x] [freegamelottery](https://freegamelottery.com/)
-* [ ] [gleam.io](http://gleam.io/)
+* [x] [gleam.io](http://gleam.io/)
 * [x] [opiumpulses](https://www.opiumpulses.com/giveaways)

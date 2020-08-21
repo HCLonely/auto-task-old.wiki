@@ -1,6 +1,12 @@
-- [首页](https://github.com/HCLonely/auto-task/wiki/%E9%A6%96%E9%A1%B5)
-- 设置
-- 适用网站
-- 功能
-- 参与开发
-- 常见问题
+| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home) | [![zh-CN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cn.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home-zh-CN) |
+| -------------------------------------------- | -------------------------------------------- |
+|                                              |                                              |
+
+* * *
+
+- [Home](https://github.com/HCLonely/auto-task/wiki/Home)
+- [Settings](https://github.com/HCLonely/auto-task/wiki/Settings)
+- [Website](https://github.com/HCLonely/auto-task/wiki/Website)
+- [Function](https://github.com/HCLonely/auto-task/wiki/Function)
+- [Contribute](https://github.com/HCLonely/auto-task/wiki/Contribute)
+- [FAQ](https://github.com/HCLonely/auto-task/wiki/FAQ)
