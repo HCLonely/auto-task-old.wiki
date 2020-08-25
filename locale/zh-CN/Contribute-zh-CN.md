@@ -48,6 +48,9 @@ auto-task # 根目录
    |  |  ├── ...
    |  ├── index.html
    |  ├── js
+   |  |  ├── lang # 设置页面i18n语言目录
+   |  |  |  ├── zh-CN.js # 中文
+   |  |  |  ├── en-US.js # 英文
    |  |  ├── i18n.js
    |  |  └── main.js
    |  ├── setting.html # 设置页面
@@ -56,6 +59,9 @@ auto-task # 根目录
    ├── scripts # 脚本源码目录
    |  ├── config.js # 配置项处理
    |  ├── defaultConf.js # 默认配置
+   |  ├── lang # 脚本i18n语言目录
+   |  |  ├── zh-CN.js # 中文
+   |  |  ├── en-US.js # 英文
    |  ├── function # 功能函数目录
    |  |  ├── getAuth.js # 获取Discord凭证
    |  |  ├── httpRequest.js # http请求函数
@@ -77,10 +83,7 @@ auto-task # 根目录
    |  └── website # 各网站相关功能函数目录
    |     ├── main.js # 自动生成，请勿修改！
    |     ├── main.template # main.js的模板，用于生成main.js
-   |     ├── banana.js
-   |     ├── freegamelottery.js
-   |     ├── giveawaysu.js
-   |     ├── ... # 各网站相关功能函数
+   |     ├── [website].js # 各网站相关功能函数
    └── style # 样式表目录
       ├── bootstrap.min.css
       ├── iconfont.min.css

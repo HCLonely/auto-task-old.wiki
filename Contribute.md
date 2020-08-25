@@ -50,6 +50,9 @@ auto-task # Root directory
    |  |  ├── ...
    |  ├── index.html
    |  ├── js
+   |  |  ├── lang # Setting page i18n language directory
+   |  |  |  ├── zh-CN.js # Chinese
+   |  |  |  ├── en-US.js # English
    |  |  ├── i18n.js
    |  |  └── main.js
    |  ├── setting.html # Settings page
@@ -58,6 +61,9 @@ auto-task # Root directory
    ├── scripts # Script source directory
    |  ├── config.js # Configuration item handling
    |  ├── defaultConf.js # Default configuration
+   |  ├── lang # Script i18n language directory
+   |  |  ├── zh-CN.js # Chinese
+   |  |  ├── en-US.js # English
    |  ├── function # Function directory
    |  |  ├── getAuth.js # Obtain Discord auth
    |  |  ├── httpRequest.js # http request
