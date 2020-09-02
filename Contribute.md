@@ -85,10 +85,7 @@ auto-task # Root directory
    |  └── website # List of functions related to each website
    |     ├── main.js # Automatically generated, please do not modify!
    |     ├── main.template # Template of main.js file, used to generate main.js
-   |     ├── banana.js
-   |     ├── freegamelottery.js
-   |     ├── giveawaysu.js
-   |     ├── ... # Functions related to each website
+   |     ├── [website].js # Functions related to each website
    └── style # Style sheet directory
       ├── bootstrap.min.css
       ├── iconfont.min.css
