@@ -81,7 +81,7 @@ auto-task # 根目录
    |  ├── i18n.js # i18n相关
    |  ├── main.js # 功能函数整合
    |  └── website # 各网站相关功能函数目录
-   |     ├── main.js # 自动生成，请勿修改！
+   |     ├── main.js # 自动生成，修改无用！
    |     ├── main.template # main.js的模板，用于生成main.js
    |     ├── [website].js # 各网站相关功能函数
    └── style # 样式表目录
