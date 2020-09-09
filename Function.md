@@ -23,6 +23,7 @@ This page introduces which functions each website supports. **Note that some fun
   - Follow & unfollow curators/developers/publishers
   - Add to wishlist & remove from wishlist
   - Follow & unfollow games
+  - Subscribe & unsubscribe forum
   - Like announcements
 - Join & leave discord servers
 - Follow & unfollow instagram users
